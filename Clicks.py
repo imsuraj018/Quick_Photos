@@ -7,7 +7,7 @@ app = Flask(__name__)
 dataset_dir = "students_dataset"
 os.makedirs(dataset_dir, exist_ok=True)
 
-camera = cv2.VideoCapture(1)
+camera = cv2.VideoCapture(2)
 current_student = None
 count = 0
 
